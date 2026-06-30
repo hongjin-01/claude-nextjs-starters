@@ -82,7 +82,7 @@ export default function ShowcasePage() {
                         </Button>
                         <Button variant="outline" className="gap-1.5">
                             <Download className="size-4" />
-                            다운로드
+                            다운로드.
                         </Button>
                         <Button variant="secondary" className="gap-1.5">
                             <ExternalLink className="size-4" />
